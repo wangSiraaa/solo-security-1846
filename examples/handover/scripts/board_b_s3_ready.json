@@ -1,0 +1,25 @@
+{
+  "script_id": "SCR-B2-READY-S3",
+  "board_id": "B2",
+  "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+  "session_id": "COLLECT-2026-1201-S3",
+  "clock": {
+    "initial_beats": 0,
+    "deviation_truth": 72
+  },
+  "service": {
+    "service_no": "SV-COL-B-04",
+    "member": "新员·顾晓",
+    "post_id": "P-COLLECT",
+    "role": "new"
+  },
+  "steps": [
+    {"op": "tick", "beats": 1500, "note": "乙板开机值守"},
+    {"op": "request", "note": "新机请求进入采集岗位"},
+    {"op": "tick", "beats": 72, "note": "到达点名同锚时刻"},
+    {"op": "rollcall", "anchor_id": "ROLL-12", "note": "点名同锚 ROLL-12"},
+    {"op": "tick", "beats": 418, "note": "就位前准备"},
+    {"op": "ready", "receipt_id": "RCP-B2-B04", "confirmed": true,
+     "note": "新员进入岗位，报出就位本地拍数 1990；就绪凭联齐全"}
+  ]
+}

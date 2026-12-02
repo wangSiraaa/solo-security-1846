@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "tool": "handover.interpreter",
+  "offline": true,
+  "script_id": "SCR-B2-READY-S3",
+  "session_id": "COLLECT-2026-1201-S3",
+  "board_id": "B2",
+  "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+  "service_no": "SV-COL-B-04",
+  "member": "新员·顾晓",
+  "post_id": "P-COLLECT",
+  "role": "new",
+  "final_local_beats": 1990,
+  "events": [
+    {
+      "seq": 0,
+      "op": "request",
+      "local_beats": 1500,
+      "service_no": "SV-COL-B-04",
+      "note": "新机请求进入采集岗位"
+    },
+    {
+      "seq": 1,
+      "op": "rollcall",
+      "local_beats": 1572,
+      "service_no": "SV-COL-B-04",
+      "note": "点名同锚 ROLL-12",
+      "anchor_id": "ROLL-12"
+    },
+    {
+      "seq": 2,
+      "op": "ready",
+      "local_beats": 1990,
+      "service_no": "SV-COL-B-04",
+      "note": "新员进入岗位，报出就位本地拍数 1990；就绪凭联齐全",
+      "confirmed": true,
+      "receipt_id": "RCP-B2-B04"
+    }
+  ],
+  "receipts": [
+    {
+      "receipt_id": "RCP-B2-B04",
+      "board_id": "B2",
+      "service_no": "SV-COL-B-04",
+      "post_id": "P-COLLECT",
+      "role": "new",
+      "point": "ready",
+      "local_beats": 1990,
+      "confirmed": true,
+      "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+      "member": "新员·顾晓",
+      "record_ref": "SCR-B2-READY-S3#2:ready",
+      "note": "新员进入岗位，报出就位本地拍数 1990；就绪凭联齐全"
+    }
+  ]
+}

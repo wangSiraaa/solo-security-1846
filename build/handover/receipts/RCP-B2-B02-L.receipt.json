@@ -1,0 +1,14 @@
+{
+  "receipt_id": "RCP-B2-B02-L",
+  "board_id": "B2",
+  "service_no": "SV-COL-B-02-L",
+  "post_id": "P-COLLECT",
+  "role": "new",
+  "point": "ready",
+  "local_beats": 2180,
+  "confirmed": true,
+  "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+  "member": "新员·陈岗",
+  "record_ref": "SCR-B2-READY-LATE#3:ready",
+  "note": "解释器给出的就位本地拍数移到 2180；就绪凭联齐全"
+}

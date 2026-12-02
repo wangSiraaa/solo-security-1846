@@ -1,0 +1,9 @@
+{
+  "rule_id": "RULE-HANDOVER-GAP-2",
+  "shift_id": "SHIFT-COLLECT-2026-1201-AM",
+  "shift_segment": [0, 100000],
+  "max_gap_beats": 2,
+  "require_nonoverlap": true,
+  "exclusive_posts": ["P-COLLECT"],
+  "note": "值班处当期条款：采集交接岗独占，允许的最长交接空窗为 2 拍（每微秒 1 拍）"
+}

@@ -1,0 +1,14 @@
+{
+  "receipt_id": "RCP-B1-A03-U",
+  "board_id": "B1",
+  "service_no": "SV-COL-A-03",
+  "post_id": "P-COLLECT",
+  "role": "old",
+  "point": "exit",
+  "local_beats": 1910,
+  "confirmed": false,
+  "board_name": "一号教学板（采集课虚拟板·甲）",
+  "member": "旧员·沈迟",
+  "record_ref": "SCR-B1-EXIT-UNCONF#1:exit",
+  "note": "退出记录已报本地拍数 1910，但没有确证真正下台的实际服务凭联（无签退/岗位释放确认）"
+}

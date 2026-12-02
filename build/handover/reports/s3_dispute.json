@@ -1,0 +1,174 @@
+{
+  "ok": false,
+  "scene_id": "S3",
+  "scene_title": "同场两条各自可行却彼此抵触的对时资料 + 一次未确证真正下台的记录",
+  "session_id": "COLLECT-2026-1201-S3",
+  "rules": {
+    "rule_id": "RULE-HANDOVER-GAP-2",
+    "max_gap_beats": 2,
+    "shift_id": "SHIFT-COLLECT-2026-1201-AM",
+    "shift_segment": [
+      0,
+      100000
+    ],
+    "require_nonoverlap": true,
+    "exclusive_posts": [
+      "P-COLLECT"
+    ]
+  },
+  "evidence_revision": null,
+  "graph_feasible": false,
+  "graph_conflict": {
+    "reason": "同场对时资料不存在一组共同相容的整数偏差（约束图含负环）",
+    "conflicting_evidence": [
+      {
+        "evidence_id": "ANC-D1",
+        "evidence_title": "对时资料甲（勘验范围 78~79）",
+        "kind": "survey_range",
+        "source": "对时资料 DTA-JIA-01：双方勘验签字的时差范围单，B2−B1 ∈ [78,79] 拍；点名同锚 ROLL-11 对读记录",
+        "raw_text": "甲资料：异机乙板读数应减七十九或七十八。",
+        "bound_endpoint": "lo",
+        "arc": "B2→B1 权 -78"
+      },
+      {
+        "evidence_id": "ANC-D2",
+        "evidence_title": "对时资料乙（勘验范围 72~73）",
+        "kind": "survey_range",
+        "source": "对时资料 DTA-YI-02：另一组双方勘验签字的时差范围单，B2−B1 ∈ [72,73] 拍；点名同锚 ROLL-12 对读记录",
+        "raw_text": "乙资料：异机乙板读数应减七十二或七十三。",
+        "bound_endpoint": "hi",
+        "arc": "B1→B2 权 73"
+      }
+    ],
+    "action": "互相抵触的对时材料应退重签"
+  },
+  "counts": {
+    "supplement": 1,
+    "conflict_return": 1
+  },
+  "overall": "not_approved",
+  "handover_items": [
+    {
+      "pair_id": "HO-S3-U",
+      "post_id": "P-COLLECT",
+      "label": "补档项：沈迟退出未确证真正下台 → 顾晓就位",
+      "status": "supplement",
+      "approved": false,
+      "verified": true,
+      "verification_problems": [],
+      "proof_missing": [
+        {
+          "receipt_id": "RCP-B1-A03-U",
+          "board_id": "B1",
+          "service_no": "SV-COL-A-03",
+          "point": "exit",
+          "local_beats": 1910,
+          "side": "旧员结束",
+          "issue": "退出报 1910，但未确证真正下台（缺实际服务凭联）"
+        }
+      ],
+      "old_end": {
+        "receipt_id": "RCP-B1-A03-U",
+        "board_id": "B1",
+        "service_no": "SV-COL-A-03",
+        "local_beats": 1910
+      },
+      "new_start": {
+        "receipt_id": "RCP-B2-B04",
+        "board_id": "B2",
+        "service_no": "SV-COL-B-04",
+        "local_beats": 1990
+      },
+      "raw_local_diff_beats": null,
+      "gap_feasible_span": null,
+      "correction_span": null,
+      "violations": [],
+      "conflict": null,
+      "supplement_order": {
+        "order_id": "BUD-S3-HO-S3-U",
+        "type": "补档单（缺一端实际服务凭联）",
+        "scene_id": "S3",
+        "session_id": "COLLECT-2026-1201-S3",
+        "pair_id": "HO-S3-U",
+        "post_id": "P-COLLECT",
+        "issued_by": "handover.audit（离线课堂值班核验）",
+        "offline_only": true,
+        "missing_ends": [
+          {
+            "receipt_id": "RCP-B1-A03-U",
+            "board_id": "B1",
+            "service_no": "SV-COL-A-03",
+            "point": "exit",
+            "local_beats": 1910,
+            "side": "旧员结束",
+            "issue": "退出报 1910，但未确证真正下台（缺实际服务凭联）"
+          }
+        ],
+        "requirement": "缺一端的实际服务凭联：请先补交该端真实服务/下台（或就位）确认凭联，经离线解释器实录与服务号核验后重新签收；本交接项在补档完成前不得批准。",
+        "status": "open",
+        "artifact_path": "build/handover/supplements/BUD-S3-HO-S3-U.json"
+      },
+      "exceedance_dossier": null,
+      "adopted_evidence_ids": [
+        "ANC-D1",
+        "ANC-D2"
+      ]
+    },
+    {
+      "pair_id": "HO-S3-C",
+      "post_id": "P-COLLECT",
+      "label": "冲突项：林值结束 → 陈岗就位（两份对时资料对质）",
+      "status": "conflict_return",
+      "approved": false,
+      "verified": true,
+      "verification_problems": [],
+      "proof_missing": [],
+      "old_end": {
+        "receipt_id": "RCP-B1-A01",
+        "board_id": "B1",
+        "service_no": "SV-COL-A-01",
+        "local_beats": 1910
+      },
+      "new_start": {
+        "receipt_id": "RCP-B2-B02",
+        "board_id": "B2",
+        "service_no": "SV-COL-B-02",
+        "local_beats": 1990
+      },
+      "raw_local_diff_beats": null,
+      "gap_feasible_span": null,
+      "correction_span": null,
+      "violations": [],
+      "conflict": {
+        "reason": "同场对时资料不存在一组共同相容的整数偏差（约束图含负环）",
+        "conflicting_evidence": [
+          {
+            "evidence_id": "ANC-D1",
+            "evidence_title": "对时资料甲（勘验范围 78~79）",
+            "kind": "survey_range",
+            "source": "对时资料 DTA-JIA-01：双方勘验签字的时差范围单，B2−B1 ∈ [78,79] 拍；点名同锚 ROLL-11 对读记录",
+            "raw_text": "甲资料：异机乙板读数应减七十九或七十八。",
+            "bound_endpoint": "lo",
+            "arc": "B2→B1 权 -78"
+          },
+          {
+            "evidence_id": "ANC-D2",
+            "evidence_title": "对时资料乙（勘验范围 72~73）",
+            "kind": "survey_range",
+            "source": "对时资料 DTA-YI-02：另一组双方勘验签字的时差范围单，B2−B1 ∈ [72,73] 拍；点名同锚 ROLL-12 对读记录",
+            "raw_text": "乙资料：异机乙板读数应减七十二或七十三。",
+            "bound_endpoint": "hi",
+            "arc": "B1→B2 权 73"
+          }
+        ],
+        "action": "互相抵触的对时材料应退重签"
+      },
+      "supplement_order": null,
+      "exceedance_dossier": null,
+      "adopted_evidence_ids": [
+        "ANC-D1",
+        "ANC-D2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "dossier_id": "EXC-S1-HO-S1-01",
+  "type": "交接超出包：落定偏差申报 + 两张板端回单",
+  "scene_id": "S1",
+  "session_id": "COLLECT-2026-1201-S1",
+  "pair_id": "HO-S1-01",
+  "post_id": "P-COLLECT",
+  "offline_only": true,
+  "current_anchor_evidence_ids": [
+    "ANC-H1"
+  ],
+  "feasible_correction_span": {
+    "boards": [
+      "B1",
+      "B2"
+    ],
+    "correction": "c = d_B2 - d_B1 = 乙板当地读数应减的拍数",
+    "c_lo": 78,
+    "c_hi": 79,
+    "possible_c": [
+      78,
+      79
+    ],
+    "upper_endpoint": {
+      "c": 79,
+      "path": "B1 → B2",
+      "path_weight": 79,
+      "testimony": [
+        {
+          "evidence_id": "ANC-H1",
+          "evidence_title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+          "kind": "anchor_range",
+          "source": "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍；点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）",
+          "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+          "bound_endpoint": "hi",
+          "arc": "B1→B2 权 79"
+        }
+      ]
+    },
+    "lower_endpoint": {
+      "c": 78,
+      "path": "B2 → B1",
+      "path_weight": -78,
+      "testimony": [
+        {
+          "evidence_id": "ANC-H1",
+          "evidence_title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+          "kind": "anchor_range",
+          "source": "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍；点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）",
+          "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+          "bound_endpoint": "lo",
+          "arc": "B2→B1 权 -78"
+        }
+      ]
+    }
+  },
+  "feasible_gap_span": {
+    "g_lo": 1,
+    "g_hi": 2
+  },
+  "clause_violations": [
+    {
+      "code": "window_exceeded",
+      "message": "最长交接空窗条款允 1 拍，而签收锚证下可行空窗 [1,2] 含越限值 [2]（全部可能值合格才批准）",
+      "values": [
+        2
+      ]
+    }
+  ],
+  "filed_deviation_set": {
+    "convention": "d_b 为板钟恒定整数偏差；本地读数 L = 共同时间 T + d_b",
+    "deviations": {
+      "B1": 0,
+      "B2": 79
+    },
+    "pinned_correction": {
+      "c": 79,
+      "relation": "c = d_B2 - d_B1 = 新板 B2 当地读数应减拍数"
+    },
+    "gap_under_filing": 1,
+    "filing_is_new_anchor": false,
+    "note": "该落定组只从当前锚证可行域中取一个端点，不是新的对时锚证；锚证仍允许跨度内其他值时，整班批准仍按全可能值规则判定。"
+  },
+  "two_board_receipts_under_filing": [
+    {
+      "receipt_id": "RCP-B1-A01",
+      "board_id": "B1",
+      "service_no": "SV-COL-A-01",
+      "role": "old_exit",
+      "point": "exit",
+      "local_beats_reported": 1910,
+      "filed_deviation_beats": 0,
+      "common_beats": 1910,
+      "confirmed": true,
+      "note": "旧员结束于一千九百一十微秒（甲板本地拍）"
+    },
+    {
+      "receipt_id": "RCP-B2-B02",
+      "board_id": "B2",
+      "service_no": "SV-COL-B-02",
+      "role": "new_ready",
+      "point": "ready",
+      "local_beats_reported": 1990,
+      "filed_deviation_beats": 79,
+      "common_beats": 1911,
+      "confirmed": true,
+      "note": "新员在异机第一千九百九十微秒进入（乙板本地拍）"
+    }
+  ],
+  "endpoint_testimony_summary": {
+    "c_hi": [
+      {
+        "evidence_id": "ANC-H1",
+        "evidence_title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+        "kind": "anchor_range",
+        "source": "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍；点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）",
+        "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+        "bound_endpoint": "hi",
+        "arc": "B1→B2 权 79"
+      }
+    ],
+    "c_lo": [
+      {
+        "evidence_id": "ANC-H1",
+        "evidence_title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+        "kind": "anchor_range",
+        "source": "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍；点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）",
+        "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+        "bound_endpoint": "lo",
+        "arc": "B2→B1 权 -78"
+      }
+    ]
+  }
+}

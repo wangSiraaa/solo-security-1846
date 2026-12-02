@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "tool": "handover.interpreter",
+  "offline": true,
+  "script_id": "SCR-B1-EXIT-BASE",
+  "session_id": "COLLECT-2026-1201-S1",
+  "board_id": "B1",
+  "board_name": "一号教学板（采集课虚拟板·甲）",
+  "service_no": "SV-COL-A-01",
+  "member": "旧员·林值",
+  "post_id": "P-COLLECT",
+  "role": "old",
+  "final_local_beats": 1910,
+  "events": [
+    {
+      "seq": 0,
+      "op": "rollcall",
+      "local_beats": 1500,
+      "service_no": "SV-COL-A-01",
+      "note": "点名同锚 ROLL-11：与二号板在同一锚点对读",
+      "anchor_id": "ROLL-11"
+    },
+    {
+      "seq": 1,
+      "op": "exit",
+      "local_beats": 1910,
+      "service_no": "SV-COL-A-01",
+      "note": "旧员结束服务，报出退出本地拍数 1910；真正下台凭联齐全",
+      "confirmed": true,
+      "receipt_id": "RCP-B1-A01"
+    }
+  ],
+  "receipts": [
+    {
+      "receipt_id": "RCP-B1-A01",
+      "board_id": "B1",
+      "service_no": "SV-COL-A-01",
+      "post_id": "P-COLLECT",
+      "role": "old",
+      "point": "exit",
+      "local_beats": 1910,
+      "confirmed": true,
+      "board_name": "一号教学板（采集课虚拟板·甲）",
+      "member": "旧员·林值",
+      "record_ref": "SCR-B1-EXIT-BASE#1:exit",
+      "note": "旧员结束服务，报出退出本地拍数 1910；真正下台凭联齐全"
+    }
+  ]
+}

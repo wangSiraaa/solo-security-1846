@@ -1,0 +1,39 @@
+{
+  "signoffs": [
+    {
+      "batch_id": "BATCH-S1-R1",
+      "scene_id": "S1",
+      "session_id": "COLLECT-2026-1201-S1",
+      "rules_id": "RULE-HANDOVER-GAP-2",
+      "decision": "approved",
+      "evidence_revision": 1,
+      "evidence_ids": [
+        "ANC-H1"
+      ],
+      "pair_ids": [
+        "HO-S1-01"
+      ],
+      "note": "第一次签收：全可能空窗 {1,2} 均满足允 2 拍条款",
+      "report_path": "build/handover/reports/trial1_s1_clause2.json",
+      "reopened_from": ""
+    },
+    {
+      "batch_id": "BATCH-S1-R2-REOPEN",
+      "scene_id": "S1",
+      "session_id": "COLLECT-2026-1201-S1",
+      "rules_id": "RULE-HANDOVER-GAP-1",
+      "decision": "approved",
+      "evidence_revision": 2,
+      "evidence_ids": [
+        "ANC-H1",
+        "ANC-SUP-02"
+      ],
+      "pair_ids": [
+        "HO-S1-01"
+      ],
+      "note": "交班点补锚 ANC-SUP-02 收窄 c=79；持 BATCH-S1-R1 旧凭单重开",
+      "report_path": "build/handover/reports/trial5_reopen_clause1_after_supp.json",
+      "reopened_from": "BATCH-S1-R1"
+    }
+  ]
+}

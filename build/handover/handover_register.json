@@ -1,0 +1,112 @@
+{
+  "register": "双板时钟回单 · 交班交接项总册",
+  "offline_only": true,
+  "strategy": "时差图（带约束来源）+ 按需查询极端时刻与端点证词；锚证只追加",
+  "convention": "1 拍 = 1 μs；g = 新员开始(共同轴) − 旧员结束(共同轴)",
+  "trials": [
+    {
+      "trial": 1,
+      "title": "1910/1990 + 锚证78~79，条款允2 → 批准",
+      "scene_id": "S1",
+      "rules_id": "RULE-HANDOVER-GAP-2",
+      "max_gap_beats": 2,
+      "pair_id": "HO-S1-01",
+      "status": "approved",
+      "gap_possible": [
+        1,
+        2
+      ],
+      "violations": [],
+      "report": "build/handover/reports/trial1_s1_clause2.json"
+    },
+    {
+      "trial": 2,
+      "title": "就位拖后至2180，旧条款允2 → 退回并附超出包",
+      "scene_id": "S2",
+      "rules_id": "RULE-HANDOVER-GAP-2",
+      "max_gap_beats": 2,
+      "pair_id": "HO-S2-01",
+      "status": "returned",
+      "gap_possible": [
+        191,
+        192
+      ],
+      "violations": [
+        {
+          "code": "window_exceeded",
+          "message": "最长交接空窗条款允 2 拍，而签收锚证下可行空窗 [191,192] 含越限值 [191, 192]（全部可能值合格才批准）",
+          "values": [
+            191,
+            192
+          ]
+        }
+      ],
+      "report": "build/handover/reports/trial2_s2_late_clause2.json",
+      "dossier": "build/handover/dossiers/EXC-S2-HO-S2-01.json"
+    },
+    {
+      "trial": 3,
+      "title": "第一次实录 + 班约改允1 → 退回",
+      "scene_id": "S1",
+      "rules_id": "RULE-HANDOVER-GAP-1",
+      "max_gap_beats": 1,
+      "pair_id": "HO-S1-01",
+      "status": "returned",
+      "gap_possible": [
+        1,
+        2
+      ],
+      "violations": [
+        {
+          "code": "window_exceeded",
+          "message": "最长交接空窗条款允 1 拍，而签收锚证下可行空窗 [1,2] 含越限值 [2]（全部可能值合格才批准）",
+          "values": [
+            2
+          ]
+        }
+      ],
+      "report": "build/handover/reports/trial3_s1_clause1.json",
+      "dossier": "build/handover/dossiers/EXC-S1-HO-S1-01.json"
+    },
+    {
+      "trial": 4,
+      "title": "两条抵触对时资料退重签 + 未确证下台先补档",
+      "scene_id": "S3",
+      "report": "build/handover/reports/trial4_s3_dispute.json",
+      "items": [
+        {
+          "pair_id": "HO-S3-U",
+          "status": "supplement",
+          "supplement_order": "BUD-S3-HO-S3-U",
+          "conflicting_evidence": []
+        },
+        {
+          "pair_id": "HO-S3-C",
+          "status": "conflict_return",
+          "supplement_order": null,
+          "conflicting_evidence": [
+            "ANC-D1",
+            "ANC-D2"
+          ]
+        }
+      ]
+    },
+    {
+      "trial": 5,
+      "title": "补锚 ANC-SUP-02 定值79 + 持旧凭单按允1重开 → 批准",
+      "scene_id": "S1",
+      "rules_id": "RULE-HANDOVER-GAP-1",
+      "max_gap_beats": 1,
+      "pair_id": "HO-S1-01",
+      "status": "approved",
+      "gap_possible": [
+        1
+      ],
+      "violations": [],
+      "report": "build/handover/reports/trial5_reopen_clause1_after_supp.json",
+      "anchor_ledger": "build/handover/ledger/anchor_ledger_s1.json",
+      "signoff_log": "build/handover/signoffs.json",
+      "original_anchor_at_reopen": "ANC-H1@revision1"
+    }
+  ]
+}

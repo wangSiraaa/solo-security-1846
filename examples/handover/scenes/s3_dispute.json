@@ -1,0 +1,117 @@
+{
+  "scene_id": "S3",
+  "title": "同场两条各自可行却彼此抵触的对时资料 + 一次未确证真正下台的记录",
+  "session_id": "COLLECT-2026-1201-S3",
+  "note": "资料甲 ANC-D1 给校正 [78,79]（单独可行，对应空窗 1~2）；资料乙 ANC-D2 给校正 [72,73]（单独也可行，对应空窗 7~8）；两者交集为空，同场无共同相容偏差，应退重签。另有旧员 SV-COL-A-03 的退出记录未确证真正下台，先交补档单。",
+  "shift": {
+    "shift_id": "SHIFT-COLLECT-2026-1201-AM",
+    "label": "采集课 2026-1201 上午班段"
+  },
+  "posts": [
+    {"post_id": "P-COLLECT", "name": "采集值守交接岗", "exclusive": true}
+  ],
+  "boards": [
+    {"board_id": "B1", "name": "一号教学板（甲）", "role": "旧员结束服务端"},
+    {"board_id": "B2", "name": "二号教学板（乙·异机）", "role": "新员进入岗位端"}
+  ],
+  "receipts": [
+    {
+      "receipt_id": "RCP-B1-A03-U",
+      "board_id": "B1",
+      "service_no": "SV-COL-A-03",
+      "post_id": "P-COLLECT",
+      "role": "old_exit",
+      "point": "exit",
+      "local_beats": 1910,
+      "confirmed": false,
+      "member": "旧员·沈迟",
+      "record_ref": "SCR-B1-EXIT-UNCONF#1:exit",
+      "note": "退出报 1910，但未确证真正下台（缺实际服务凭联）"
+    },
+    {
+      "receipt_id": "RCP-B2-B04",
+      "board_id": "B2",
+      "service_no": "SV-COL-B-04",
+      "post_id": "P-COLLECT",
+      "role": "new_ready",
+      "point": "ready",
+      "local_beats": 1990,
+      "confirmed": true,
+      "member": "新员·顾晓",
+      "record_ref": "SCR-B2-READY-S3#2:ready",
+      "note": "新员就位 1990，凭联齐全"
+    },
+    {
+      "receipt_id": "RCP-B1-A01",
+      "board_id": "B1",
+      "service_no": "SV-COL-A-01",
+      "post_id": "P-COLLECT",
+      "role": "old_exit",
+      "point": "exit",
+      "local_beats": 1910,
+      "confirmed": true,
+      "member": "旧员·林值",
+      "record_ref": "SCR-B1-EXIT-BASE#1:exit",
+      "note": "旧员结束 1910，凭联齐全（用于冲突资料对质的交接项）"
+    },
+    {
+      "receipt_id": "RCP-B2-B02",
+      "board_id": "B2",
+      "service_no": "SV-COL-B-02",
+      "post_id": "P-COLLECT",
+      "role": "new_ready",
+      "point": "ready",
+      "local_beats": 1990,
+      "confirmed": true,
+      "member": "新员·陈岗",
+      "record_ref": "SCR-B2-READY-BASE#2:ready",
+      "note": "新员就位 1990，凭联齐全"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ANC-D1",
+      "kind": "survey_range",
+      "title": "对时资料甲（勘验范围 78~79）",
+      "constraints": [
+        {"u": "B1", "v": "B2", "lo": 78, "hi": 79}
+      ],
+      "sources": [
+        "对时资料 DTA-JIA-01：双方勘验签字的时差范围单，B2−B1 ∈ [78,79] 拍",
+        "点名同锚 ROLL-11 对读记录"
+      ],
+      "raw_text": "甲资料：异机乙板读数应减七十九或七十八。",
+      "signed": true
+    },
+    {
+      "evidence_id": "ANC-D2",
+      "kind": "survey_range",
+      "title": "对时资料乙（勘验范围 72~73）",
+      "constraints": [
+        {"u": "B1", "v": "B2", "lo": 72, "hi": 73}
+      ],
+      "sources": [
+        "对时资料 DTA-YI-02：另一组双方勘验签字的时差范围单，B2−B1 ∈ [72,73] 拍",
+        "点名同锚 ROLL-12 对读记录"
+      ],
+      "raw_text": "乙资料：异机乙板读数应减七十二或七十三。",
+      "signed": true
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "HO-S3-U",
+      "post_id": "P-COLLECT",
+      "old_receipt_id": "RCP-B1-A03-U",
+      "new_receipt_id": "RCP-B2-B04",
+      "label": "补档项：沈迟退出未确证真正下台 → 顾晓就位"
+    },
+    {
+      "pair_id": "HO-S3-C",
+      "post_id": "P-COLLECT",
+      "old_receipt_id": "RCP-B1-A01",
+      "new_receipt_id": "RCP-B2-B02",
+      "label": "冲突项：林值结束 → 陈岗就位（两份对时资料对质）"
+    }
+  ]
+}

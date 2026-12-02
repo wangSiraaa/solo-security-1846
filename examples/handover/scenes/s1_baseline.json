@@ -1,0 +1,74 @@
+{
+  "scene_id": "S1",
+  "title": "第一次板端实录：旧员 1910 退出，新员异机 1990 就位",
+  "session_id": "COLLECT-2026-1201-S1",
+  "note": "签收锚证使乙板当地读数应减七十九或七十八；空窗为一或两拍。",
+  "shift": {
+    "shift_id": "SHIFT-COLLECT-2026-1201-AM",
+    "label": "采集课 2026-1201 上午班段"
+  },
+  "posts": [
+    {"post_id": "P-COLLECT", "name": "采集值守交接岗", "exclusive": true,
+     "note": "不得同时占用：旧员结束与新员开始在共同时间轴上不可重叠"}
+  ],
+  "boards": [
+    {"board_id": "B1", "name": "一号教学板（甲）", "role": "旧员结束服务端"},
+    {"board_id": "B2", "name": "二号教学板（乙·异机）", "role": "新员进入岗位端"}
+  ],
+  "receipts": [
+    {
+      "receipt_id": "RCP-B1-A01",
+      "board_id": "B1",
+      "board_name": "一号教学板（采集课虚拟板·甲）",
+      "service_no": "SV-COL-A-01",
+      "post_id": "P-COLLECT",
+      "role": "old_exit",
+      "point": "exit",
+      "local_beats": 1910,
+      "confirmed": true,
+      "member": "旧员·林值",
+      "record_ref": "SCR-B1-EXIT-BASE#1:exit",
+      "note": "旧员结束于一千九百一十微秒（甲板本地拍）"
+    },
+    {
+      "receipt_id": "RCP-B2-B02",
+      "board_id": "B2",
+      "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+      "service_no": "SV-COL-B-02",
+      "post_id": "P-COLLECT",
+      "role": "new_ready",
+      "point": "ready",
+      "local_beats": 1990,
+      "confirmed": true,
+      "member": "新员·陈岗",
+      "record_ref": "SCR-B2-READY-BASE#2:ready",
+      "note": "新员在异机第一千九百九十微秒进入（乙板本地拍）"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ANC-H1",
+      "kind": "anchor_range",
+      "title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+      "constraints": [
+        {"u": "B1", "v": "B2", "lo": 78, "hi": 79}
+      ],
+      "sources": [
+        "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍",
+        "点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）"
+      ],
+      "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+      "signed": true,
+      "added_note": "第一次签收采用的原版锚证"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "HO-S1-01",
+      "post_id": "P-COLLECT",
+      "old_receipt_id": "RCP-B1-A01",
+      "new_receipt_id": "RCP-B2-B02",
+      "label": "采集交接：林值结束 → 陈岗进入"
+    }
+  ]
+}

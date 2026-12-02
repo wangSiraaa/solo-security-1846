@@ -1,0 +1,14 @@
+{
+  "receipt_id": "RCP-B2-B02",
+  "board_id": "B2",
+  "service_no": "SV-COL-B-02",
+  "post_id": "P-COLLECT",
+  "role": "new",
+  "point": "ready",
+  "local_beats": 1990,
+  "confirmed": true,
+  "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+  "member": "新员·陈岗",
+  "record_ref": "SCR-B2-READY-BASE#2:ready",
+  "note": "新员进入岗位，报出就位本地拍数 1990；就绪凭联齐全"
+}

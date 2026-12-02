@@ -1,0 +1,23 @@
+{
+  "script_id": "SCR-B1-EXIT-UNCONF",
+  "board_id": "B1",
+  "board_name": "一号教学板（采集课虚拟板·甲）",
+  "session_id": "COLLECT-2026-1201-S3",
+  "clock": {
+    "initial_beats": 0,
+    "deviation_truth": 0
+  },
+  "service": {
+    "service_no": "SV-COL-A-03",
+    "member": "旧员·沈迟",
+    "post_id": "P-COLLECT",
+    "role": "old"
+  },
+  "steps": [
+    {"op": "tick", "beats": 1500, "note": "当班值守"},
+    {"op": "rollcall", "anchor_id": "ROLL-12", "note": "点名同锚 ROLL-12"},
+    {"op": "tick", "beats": 410, "note": "到点报结束"},
+    {"op": "exit", "receipt_id": "RCP-B1-A03-U", "confirmed": false,
+     "note": "退出记录已报本地拍数 1910，但没有确证真正下台的实际服务凭联（无签退/岗位释放确认）"}
+  ]
+}

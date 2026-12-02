@@ -1,0 +1,23 @@
+{
+  "script_id": "SCR-B1-EXIT-BASE",
+  "board_id": "B1",
+  "board_name": "一号教学板（采集课虚拟板·甲）",
+  "session_id": "COLLECT-2026-1201-S1",
+  "clock": {
+    "initial_beats": 0,
+    "deviation_truth": 0
+  },
+  "service": {
+    "service_no": "SV-COL-A-01",
+    "member": "旧员·林值",
+    "post_id": "P-COLLECT",
+    "role": "old"
+  },
+  "steps": [
+    {"op": "tick", "beats": 1500, "note": "当班值守、采集巡检（板钟本地拍）"},
+    {"op": "rollcall", "anchor_id": "ROLL-11", "note": "点名同锚 ROLL-11：与二号板在同一锚点对读"},
+    {"op": "tick", "beats": 410, "note": "收尾采集与工具交接准备"},
+    {"op": "exit", "receipt_id": "RCP-B1-A01", "confirmed": true,
+     "note": "旧员结束服务，报出退出本地拍数 1910；真正下台凭联齐全"}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "tool": "handover.interpreter",
+  "offline": true,
+  "script_id": "SCR-B2-READY-LATE",
+  "session_id": "COLLECT-2026-1201-S2",
+  "board_id": "B2",
+  "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+  "service_no": "SV-COL-B-02-L",
+  "member": "新员·陈岗",
+  "post_id": "P-COLLECT",
+  "role": "new",
+  "final_local_beats": 2180,
+  "events": [
+    {
+      "seq": 0,
+      "op": "request",
+      "local_beats": 1500,
+      "service_no": "SV-COL-B-02-L",
+      "note": "新机请求发出（随后被实际拖后）"
+    },
+    {
+      "seq": 1,
+      "op": "rollcall",
+      "local_beats": 1579,
+      "service_no": "SV-COL-B-02-L",
+      "note": "点名同锚 ROLL-11：乙板该刻本地读数 1579",
+      "anchor_id": "ROLL-11"
+    },
+    {
+      "seq": 2,
+      "op": "delay",
+      "local_beats": 1769,
+      "service_no": "SV-COL-B-02-L",
+      "note": "课堂注入：把新机请求实际拖后 190 拍，解释器就位时刻整体后移"
+    },
+    {
+      "seq": 3,
+      "op": "ready",
+      "local_beats": 2180,
+      "service_no": "SV-COL-B-02-L",
+      "note": "解释器给出的就位本地拍数移到 2180；就绪凭联齐全",
+      "confirmed": true,
+      "receipt_id": "RCP-B2-B02-L"
+    }
+  ],
+  "receipts": [
+    {
+      "receipt_id": "RCP-B2-B02-L",
+      "board_id": "B2",
+      "service_no": "SV-COL-B-02-L",
+      "post_id": "P-COLLECT",
+      "role": "new",
+      "point": "ready",
+      "local_beats": 2180,
+      "confirmed": true,
+      "board_name": "二号教学板（采集课虚拟板·乙·异机）",
+      "member": "新员·陈岗",
+      "record_ref": "SCR-B2-READY-LATE#3:ready",
+      "note": "解释器给出的就位本地拍数移到 2180；就绪凭联齐全"
+    }
+  ]
+}

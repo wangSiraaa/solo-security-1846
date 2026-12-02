@@ -1,0 +1,72 @@
+{
+  "pair_id": "HO-S1-01",
+  "old_end": {
+    "board": "B1",
+    "service_no": "SV-COL-A-01",
+    "local_beats": 1910
+  },
+  "new_start": {
+    "board": "B2",
+    "service_no": "SV-COL-B-02",
+    "local_beats": 1990
+  },
+  "raw_local_diff": 80,
+  "correction_span": {
+    "boards": [
+      "B1",
+      "B2"
+    ],
+    "correction": "c = d_B2 - d_B1 = 乙板当地读数应减的拍数",
+    "c_lo": 78,
+    "c_hi": 79,
+    "possible_c": [
+      78,
+      79
+    ],
+    "upper_endpoint": {
+      "c": 79,
+      "path": "B1 → B2",
+      "path_weight": 79,
+      "testimony": [
+        {
+          "evidence_id": "ANC-H1",
+          "evidence_title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+          "kind": "anchor_range",
+          "source": "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍；点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）",
+          "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+          "bound_endpoint": "hi",
+          "arc": "B1→B2 权 79"
+        }
+      ]
+    },
+    "lower_endpoint": {
+      "c": 78,
+      "path": "B2 → B1",
+      "path_weight": -78,
+      "testimony": [
+        {
+          "evidence_id": "ANC-H1",
+          "evidence_title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+          "kind": "anchor_range",
+          "source": "双方勘验时差范围 SURV-2026-03：勘验员与值班员共同勘验，B2−B1 时差范围 [78,79] 拍；点名同锚 ROLL-11（离线解释器实录 SCR-B1-EXIT-BASE / SCR-B2-READY-BASE 的 rollcall 事件）",
+          "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八（每微秒一拍）。",
+          "bound_endpoint": "lo",
+          "arc": "B2→B1 权 -78"
+        }
+      ]
+    }
+  },
+  "gap_span": {
+    "g_lo": 1,
+    "g_hi": 2,
+    "possible_gaps": [
+      1,
+      2
+    ]
+  },
+  "extreme_moments_on_old_board_scale": {
+    "old_end_local": 1910,
+    "new_ready_corrected_earliest": 1911,
+    "new_ready_corrected_latest": 1912
+  }
+}

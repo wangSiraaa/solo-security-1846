@@ -1,0 +1,23 @@
+{
+  "order_id": "BUD-S3-HO-S3-U",
+  "type": "补档单（缺一端实际服务凭联）",
+  "scene_id": "S3",
+  "session_id": "COLLECT-2026-1201-S3",
+  "pair_id": "HO-S3-U",
+  "post_id": "P-COLLECT",
+  "issued_by": "handover.audit（离线课堂值班核验）",
+  "offline_only": true,
+  "missing_ends": [
+    {
+      "receipt_id": "RCP-B1-A03-U",
+      "board_id": "B1",
+      "service_no": "SV-COL-A-03",
+      "point": "exit",
+      "local_beats": 1910,
+      "side": "旧员结束",
+      "issue": "退出报 1910，但未确证真正下台（缺实际服务凭联）"
+    }
+  ],
+  "requirement": "缺一端的实际服务凭联：请先补交该端真实服务/下台（或就位）确认凭联，经离线解释器实录与服务号核验后重新签收；本交接项在补档完成前不得批准。",
+  "status": "open"
+}

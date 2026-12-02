@@ -1,0 +1,71 @@
+{
+  "scene_id": "S2",
+  "title": "新机请求实际拖后：解释器把就位时刻移到 2180 微秒",
+  "session_id": "COLLECT-2026-1201-S2",
+  "note": "同一锚证 ANC-H1（校正 78~79），新员就位本地拍由 1990 后移到 2180；旧条款（允 2 拍）不准签。",
+  "shift": {
+    "shift_id": "SHIFT-COLLECT-2026-1201-AM",
+    "label": "采集课 2026-1201 上午班段"
+  },
+  "posts": [
+    {"post_id": "P-COLLECT", "name": "采集值守交接岗", "exclusive": true}
+  ],
+  "boards": [
+    {"board_id": "B1", "name": "一号教学板（甲）", "role": "旧员结束服务端"},
+    {"board_id": "B2", "name": "二号教学板（乙·异机）", "role": "新员进入岗位端"}
+  ],
+  "receipts": [
+    {
+      "receipt_id": "RCP-B1-A01",
+      "board_id": "B1",
+      "service_no": "SV-COL-A-01",
+      "post_id": "P-COLLECT",
+      "role": "old_exit",
+      "point": "exit",
+      "local_beats": 1910,
+      "confirmed": true,
+      "member": "旧员·林值",
+      "record_ref": "SCR-B1-EXIT-BASE#1:exit",
+      "note": "旧员结束仍为 1910 微秒"
+    },
+    {
+      "receipt_id": "RCP-B2-B02-L",
+      "board_id": "B2",
+      "service_no": "SV-COL-B-02-L",
+      "post_id": "P-COLLECT",
+      "role": "new_ready",
+      "point": "ready",
+      "local_beats": 2180,
+      "confirmed": true,
+      "member": "新员·陈岗",
+      "record_ref": "SCR-B2-READY-LATE#3:ready",
+      "note": "拖后注入后解释器给出的就位时刻：二千一百八十微秒"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ANC-H1",
+      "kind": "anchor_range",
+      "title": "签收锚证 ANC-H1：异机乙板读数应减 79 或 78 拍",
+      "constraints": [
+        {"u": "B1", "v": "B2", "lo": 78, "hi": 79}
+      ],
+      "sources": [
+        "双方勘验时差范围 SURV-2026-03：B2−B1 时差范围 [78,79] 拍",
+        "点名同锚 ROLL-11（离线解释器实录 SCR-B2-READY-LATE 的 rollcall 事件）"
+      ],
+      "raw_text": "签收锚证：二号异机板的当地读数校正到一号板尺度时，应减七十九或七十八。",
+      "signed": true,
+      "added_note": "拖后案沿用同场锚证"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "HO-S2-01",
+      "post_id": "P-COLLECT",
+      "old_receipt_id": "RCP-B1-A01",
+      "new_receipt_id": "RCP-B2-B02-L",
+      "label": "拖后交接：林值结束 → 陈岗（就位@2180）"
+    }
+  ]
+}

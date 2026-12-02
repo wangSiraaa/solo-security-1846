@@ -1,0 +1,14 @@
+{
+  "receipt_id": "RCP-B1-A01",
+  "board_id": "B1",
+  "service_no": "SV-COL-A-01",
+  "post_id": "P-COLLECT",
+  "role": "old",
+  "point": "exit",
+  "local_beats": 1910,
+  "confirmed": true,
+  "board_name": "一号教学板（采集课虚拟板·甲）",
+  "member": "旧员·林值",
+  "record_ref": "SCR-B1-EXIT-BASE#1:exit",
+  "note": "旧员结束服务，报出退出本地拍数 1910；真正下台凭联齐全"
+}

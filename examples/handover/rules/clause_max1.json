@@ -1,0 +1,9 @@
+{
+  "rule_id": "RULE-HANDOVER-GAP-1",
+  "shift_id": "SHIFT-COLLECT-2026-1201-AM",
+  "shift_segment": [0, 100000],
+  "max_gap_beats": 1,
+  "require_nonoverlap": true,
+  "exclusive_posts": ["P-COLLECT"],
+  "note": "班约改严：允许的最长交接空窗改为 1 拍"
+}
